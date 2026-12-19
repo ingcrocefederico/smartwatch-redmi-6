@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FaceProject DeviceType="465" Id="167371030">
+  <Screen Title="macOS 51 Atardecer" Bitmap="preview.png">
+    <Widget Shape="30" Name="fondo" Bitmap="bg.png" X="0" Y="0" Width="432" Height="514" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="temp" BitmapList="mb_0.png|mb_1.png|mb_2.png|mb_3.png|mb_4.png|mb_5.png|mb_6.png|mb_7.png|mb_8.png|mb_9.png" X="270" Y="8" Width="18" Height="18" Alpha="255" Visible_Src="0" Digits="2" Alignment="2" Value_Src="2031" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="grado" Bitmap="mb_°.png" X="288" Y="8" Width="8" Height="18" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="bat" BitmapList="mb_0.png|mb_1.png|mb_2.png|mb_3.png|mb_4.png|mb_5.png|mb_6.png|mb_7.png|mb_8.png|mb_9.png" X="360" Y="8" Width="27" Height="18" Alpha="255" Visible_Src="0" Digits="3" Alignment="2" Value_Src="0841" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="pct" Bitmap="mb_%.png" X="387" Y="8" Width="16" Height="18" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[weather]" Bitmap="btn_weather.png" X="240" Y="0" Width="90" Height="36" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="al_h" BitmapList="al_0.png|al_1.png|al_2.png|al_3.png|al_4.png|al_5.png|al_6.png|al_7.png|al_8.png|al_9.png" X="48" Y="80" Width="30" Height="28" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="0851" Spacing="0" Blanking="0" />
+    <Widget Shape="30" Name="al_dp" Bitmap="al_dp.png" X="78" Y="80" Width="9" Height="28" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="al_m" BitmapList="al_0.png|al_1.png|al_2.png|al_3.png|al_4.png|al_5.png|al_6.png|al_7.png|al_8.png|al_9.png" X="87" Y="80" Width="30" Height="28" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1051" Spacing="0" Blanking="0" />
+    <Widget Shape="30" Name="btn_[alarm]" Bitmap="btn_alarm.png" X="30" Y="52" Width="372" Height="66" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="hora" BitmapList="big_0.png|big_1.png|big_2.png|big_3.png|big_4.png|big_5.png|big_6.png|big_7.png|big_8.png|big_9.png" X="39" Y="150" Width="158" Height="155" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="0811" Spacing="0" Blanking="0" />
+    <Widget Shape="30" Name="dp" Bitmap="big_dp.png" X="197" Y="150" Width="37" Height="155" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="min" BitmapList="big_0.png|big_1.png|big_2.png|big_3.png|big_4.png|big_5.png|big_6.png|big_7.png|big_8.png|big_9.png" X="234" Y="150" Width="158" Height="155" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1011" Spacing="0" Blanking="0" />
+    <Widget Shape="31" Name="sem" BitmapList="(0):sem_0.png|(1):sem_1.png|(2):sem_2.png|(3):sem_3.png|(4):sem_4.png|(5):sem_5.png|(6):sem_6.png" X="152" Y="307" Width="45" Height="23" Alpha="255" Alignment="0" DefaultIndex="0" Index_Src="2012" Value_Src="2012" Spacing="0" Blanking="0" Visible_Src="0" />
+    <Widget Shape="32" Name="dia" BitmapList="dt_0.png|dt_1.png|dt_2.png|dt_3.png|dt_4.png|dt_5.png|dt_6.png|dt_7.png|dt_8.png|dt_9.png" X="195" Y="307" Width="24" Height="23" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1812" Spacing="0" Blanking="1" />
+    <Widget Shape="31" Name="mes" BitmapList="(1):mes_1.png|(2):mes_2.png|(3):mes_3.png|(4):mes_4.png|(5):mes_5.png|(6):mes_6.png|(7):mes_7.png|(8):mes_8.png|(9):mes_9.png|(10):mes_10.png|(11):mes_11.png|(12):mes_12.png" X="227" Y="307" Width="42" Height="23" Alpha="255" Alignment="0" DefaultIndex="1" Index_Src="1012" Value_Src="1012" Spacing="0" Blanking="0" Visible_Src="0" />
+    <Widget Shape="32" Name="d_temp" BitmapList="dk_0.png|dk_1.png|dk_2.png|dk_3.png|dk_4.png|dk_5.png|dk_6.png|dk_7.png|dk_8.png|dk_9.png" X="74" Y="458" Width="20" Height="19" Alpha="255" Visible_Src="0" Digits="2" Alignment="2" Value_Src="2031" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="d_grado" Bitmap="dk_°.png" X="94" Y="458" Width="9" Height="19" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="d_pasos" BitmapList="dk_0.png|dk_1.png|dk_2.png|dk_3.png|dk_4.png|dk_5.png|dk_6.png|dk_7.png|dk_8.png|dk_9.png" X="191" Y="458" Width="50" Height="19" Alpha="255" Visible_Src="0" Digits="5" Alignment="1" Value_Src="0821" Spacing="0" Blanking="1" />
+    <Widget Shape="32" Name="d_pulso" BitmapList="dk_0.png|dk_1.png|dk_2.png|dk_3.png|dk_4.png|dk_5.png|dk_6.png|dk_7.png|dk_8.png|dk_9.png" X="326" Y="458" Width="30" Height="19" Alpha="255" Visible_Src="0" Digits="3" Alignment="1" Value_Src="0822" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="btn_[weather]" Bitmap="btn_weather.png" X="40" Y="406" Width="110" Height="84" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[steps]" Bitmap="btn_steps.png" X="161" Y="406" Width="110" Height="84" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[hrm]" Bitmap="btn_hrm.png" X="282" Y="406" Width="110" Height="84" Alpha="255" Visible_Src="0" />
+  </Screen>
+</FaceProject>
