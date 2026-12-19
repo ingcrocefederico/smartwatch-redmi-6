@@ -1,7 +1,10 @@
 name: Compilar esferas
 on:
   push:
+    paths-ignore: ['faces/**']
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: windows-latest
@@ -25,3 +28,12 @@ jobs:
         with:
           name: esferas
           path: faces/
+      - name: Guardar los .face en el repo
+        shell: pwsh
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add faces
+          git commit -m "Esferas compiladas [skip ci]"
+          if ($LASTEXITCODE -eq 0) { git push }
+          exit 0
