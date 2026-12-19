@@ -1,0 +1,27 @@
+name: Compilar esferas
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar con el compilador de Mi Create
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path faces | Out-Null
+          Get-ChildItem projects -Directory | ForEach-Object {
+            $n = $_.Name
+            $p = $_.FullName
+            New-Item -ItemType Directory -Force -Path "$p\output" | Out-Null
+            Write-Host "== $n =="
+            & .\compiler\compile.exe -b "$p\$n.fprj" "$p\output" "$n.face" 1461256429
+            Get-ChildItem "$p\output" | Format-Table Name, Length
+            Copy-Item "$p\output\*" faces\ -ErrorAction SilentlyContinue
+          }
+          Get-ChildItem faces
+      - uses: actions/upload-artifact@v4
+        with:
+          name: esferas
+          path: faces/
