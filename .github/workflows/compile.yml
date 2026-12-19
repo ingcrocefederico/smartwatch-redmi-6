@@ -22,6 +22,13 @@ jobs:
             $id = ([xml](Get-Content "$p\$n.fprj")).FaceProject.Id
             Write-Host "ID: $id"
             & .\compiler\compile.exe -b "$p\$n.fprj" "$p\output" "$n.face" $id
+            $f = "$p\output\$n.face"
+            if (Test-Path $f) {
+              $b = [IO.File]::ReadAllBytes($f)
+              [Text.Encoding]::ASCII.GetBytes($id).CopyTo($b, 40)
+              [IO.File]::WriteAllBytes($f, $b)
+              Write-Host "ID $id escrito en $n.face"
+            }
             Get-ChildItem "$p\output" | Format-Table Name, Length
             Copy-Item "$p\output\*" faces\ -ErrorAction SilentlyContinue
           }
