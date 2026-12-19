@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FaceProject DeviceType="465" Id="16736070">
+  <Screen Title="Minimalista 51 V7" Bitmap="preview.png">
+    <Widget Shape="30" Name="fondo" Bitmap="bg.png" X="0" Y="0" Width="432" Height="514" Alpha="255" Visible_Src="0" />
+    <Widget Shape="31" Name="sem" BitmapList="(0):sem_0.png|(1):sem_1.png|(2):sem_2.png|(3):sem_3.png|(4):sem_4.png|(5):sem_5.png|(6):sem_6.png" X="36" Y="40" Width="59" Height="28" Alpha="255" Alignment="0" DefaultIndex="0" Index_Src="2012" Value_Src="2012" Spacing="0" Blanking="0" Visible_Src="0" />
+    <Widget Shape="32" Name="dia" BitmapList="top_0.png|top_1.png|top_2.png|top_3.png|top_4.png|top_5.png|top_6.png|top_7.png|top_8.png|top_9.png" X="91" Y="40" Width="30" Height="28" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1812" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="btn_[calendar]" Bitmap="btn_calendar.png" X="26" Y="30" Width="99" Height="48" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="temp" BitmapList="top_0.png|top_1.png|top_2.png|top_3.png|top_4.png|top_5.png|top_6.png|top_7.png|top_8.png|top_9.png" X="161" Y="40" Width="30" Height="28" Alpha="255" Visible_Src="0" Digits="2" Alignment="2" Value_Src="2031" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="grado" Bitmap="top_deg.png" X="191" Y="40" Width="11" Height="28" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[weather]" Bitmap="btn_weather.png" X="121" Y="30" Width="96" Height="48" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="pct" Bitmap="top_pct.png" X="375" Y="40" Width="21" Height="28" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="bat" BitmapList="top_0.png|top_1.png|top_2.png|top_3.png|top_4.png|top_5.png|top_6.png|top_7.png|top_8.png|top_9.png" X="330" Y="40" Width="45" Height="28" Alpha="255" Visible_Src="0" Digits="3" Alignment="2" Value_Src="0841" Spacing="0" Blanking="1" />
+    <Widget Shape="32" Name="hora" BitmapList="H_0.png|H_1.png|H_2.png|H_3.png|H_4.png|H_5.png|H_6.png|H_7.png|H_8.png|H_9.png" X="30" Y="128" Width="176" Height="159" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="0811" Spacing="0" Blanking="0" />
+    <Widget Shape="32" Name="min" BitmapList="M_0.png|M_1.png|M_2.png|M_3.png|M_4.png|M_5.png|M_6.png|M_7.png|M_8.png|M_9.png" X="214" Y="197" Width="78" Height="72" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1011" Spacing="0" Blanking="0" />
+    <Widget Shape="32" Name="pasos" BitmapList="st_0.png|st_1.png|st_2.png|st_3.png|st_4.png|st_5.png|st_6.png|st_7.png|st_8.png|st_9.png" X="104" Y="360" Width="60" Height="23" Alpha="255" Visible_Src="0" Digits="5" Alignment="0" Value_Src="0821" Spacing="0" Blanking="1" />
+    <Widget Shape="31" Name="barra" BitmapList="(0):barra_0.png|(5):barra_5.png|(10):barra_10.png|(15):barra_15.png|(20):barra_20.png|(25):barra_25.png|(30):barra_30.png|(35):barra_35.png|(40):barra_40.png|(45):barra_45.png|(50):barra_50.png|(55):barra_55.png|(60):barra_60.png|(65):barra_65.png|(70):barra_70.png|(75):barra_75.png|(80):barra_80.png|(85):barra_85.png|(90):barra_90.png|(95):barra_95.png|(100):barra_100.png" X="36" Y="391" Width="360" Height="8" Alpha="255" Alignment="0" DefaultIndex="0" Index_Src="1021" Value_Src="1021" Spacing="0" Blanking="0" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[steps]" Bitmap="btn_steps.png" X="28" Y="352" Width="376" Height="53" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="al_h" BitmapList="lo_0.png|lo_1.png|lo_2.png|lo_3.png|lo_4.png|lo_5.png|lo_6.png|lo_7.png|lo_8.png|lo_9.png" X="66" Y="452" Width="26" Height="24" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="0851" Spacing="0" Blanking="0" />
+    <Widget Shape="30" Name="al_dp" Bitmap="lo_dp.png" X="92" Y="452" Width="6" Height="24" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="al_m" BitmapList="lo_0.png|lo_1.png|lo_2.png|lo_3.png|lo_4.png|lo_5.png|lo_6.png|lo_7.png|lo_8.png|lo_9.png" X="98" Y="452" Width="26" Height="24" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1051" Spacing="0" Blanking="0" />
+    <Widget Shape="30" Name="btn_[alarm]" Bitmap="btn_alarm.png" X="30" Y="440" Width="150" Height="48" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="pulso" BitmapList="hr_0.png|hr_1.png|hr_2.png|hr_3.png|hr_4.png|hr_5.png|hr_6.png|hr_7.png|hr_8.png|hr_9.png" X="357" Y="452" Width="39" Height="24" Alpha="255" Visible_Src="0" Digits="3" Alignment="2" Value_Src="0822" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="btn_[hrm]" Bitmap="btn_hrm.png" X="317" Y="440" Width="87" Height="48" Alpha="255" Visible_Src="0" />
+  </Screen>
+</FaceProject>
