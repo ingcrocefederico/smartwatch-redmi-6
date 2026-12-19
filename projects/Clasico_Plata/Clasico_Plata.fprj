@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FaceProject DeviceType="465" Id="167390050">
+  <Screen Title="Clasico_Plata" Bitmap="preview.png">
+    <Widget Shape="30" Name="fondo" Bitmap="bg.png" X="0" Y="0" Width="432" Height="514" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="dia" BitmapList="dd_0.png|dd_1.png|dd_2.png|dd_3.png|dd_4.png|dd_5.png|dd_6.png|dd_7.png|dd_8.png|dd_9.png" X="362" Y="244" Width="30" Height="28" Alpha="255" Visible_Src="0" Digits="2" Alignment="1" Value_Src="1812" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="btn_[calendar]" Bitmap="btn_calendar.png" X="344" Y="230" Width="66" Height="54" Alpha="255" Visible_Src="0" />
+    <Widget Shape="27" Name="agujas" X="0" Y="0" Width="432" Height="514" Alpha="255" Visible_Src="0" HourHandCorrection_En="1" MinuteHandCorrection_En="1" Background_ImageName="" BgImage_rotate_xc="0" BgImage_rotate_yc="0" HourHand_ImageName="hora.png" HourImage_rotate_xc="20" HourImage_rotate_yc="120" MinuteHand_Image="min.png" MinuteImage_rotate_xc="18" MinuteImage_rotate_yc="180" SecondHand_Image="seg.png" SecondImage_rotate_xc="13" SecondImage_rotate_yc="186" />
+    <Widget Shape="30" Name="tapa" Bitmap="cap.png" X="204" Y="245" Width="24" Height="24" Alpha="255" Visible_Src="0" />
+  </Screen>
+</FaceProject>
