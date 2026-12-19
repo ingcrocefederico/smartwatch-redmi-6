@@ -2,16 +2,18 @@
 <FaceProject DeviceType="465" Id="167391020">
   <Screen Title="ClasicoPlus_Grafito" Bitmap="preview.png">
     <Widget Shape="30" Name="fondo" Bitmap="bg.png" X="0" Y="0" Width="432" Height="514" Alpha="255" Visible_Src="0" />
-    <Widget Shape="31" Name="sem" BitmapList="(0):sem_0.png|(1):sem_1.png|(2):sem_2.png|(3):sem_3.png|(4):sem_4.png|(5):sem_5.png|(6):sem_6.png" X="336" Y="247" Width="45" Height="23" Alpha="255" Alignment="0" DefaultIndex="0" Index_Src="2012" Value_Src="2012" Spacing="0" Blanking="0" Visible_Src="0" />
+    <Widget Shape="31" Name="sem" BitmapList="(0):sem_0.png|(1):sem_1.png|(2):sem_2.png|(3):sem_3.png|(4):sem_4.png|(5):sem_5.png|(6):sem_6.png" X="330" Y="247" Width="45" Height="23" Alpha="255" Alignment="0" DefaultIndex="0" Index_Src="2012" Value_Src="2012" Spacing="0" Blanking="0" Visible_Src="0" />
     <Widget Shape="32" Name="dia" BitmapList="dd_0.png|dd_1.png|dd_2.png|dd_3.png|dd_4.png|dd_5.png|dd_6.png|dd_7.png|dd_8.png|dd_9.png" X="380" Y="244" Width="30" Height="28" Alpha="255" Visible_Src="0" Digits="2" Alignment="2" Value_Src="1812" Spacing="0" Blanking="1" />
-    <Widget Shape="30" Name="btn_[calendar]" Bitmap="btn_calendar.png" X="318" Y="230" Width="110" Height="54" Alpha="255" Visible_Src="0" />
-    <Widget Shape="32" Name="temp" BitmapList="ex_0.png|ex_1.png|ex_2.png|ex_3.png|ex_4.png|ex_5.png|ex_6.png|ex_7.png|ex_8.png|ex_9.png" X="40" Y="246" Width="24" Height="23" Alpha="255" Visible_Src="0" Digits="2" Alignment="2" Value_Src="2031" Spacing="0" Blanking="1" />
-    <Widget Shape="30" Name="grado" Bitmap="ex_deg.png" X="64" Y="246" Width="10" Height="23" Alpha="255" Visible_Src="0" />
-    <Widget Shape="30" Name="btn_[weather]" Bitmap="btn_weather.png" X="0" Y="230" Width="94" Height="54" Alpha="255" Visible_Src="0" />
-    <Widget Shape="32" Name="al_h" BitmapList="ex_0.png|ex_1.png|ex_2.png|ex_3.png|ex_4.png|ex_5.png|ex_6.png|ex_7.png|ex_8.png|ex_9.png" X="198" Y="389" Width="24" Height="23" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="0851" Spacing="0" Blanking="0" />
-    <Widget Shape="30" Name="al_dp" Bitmap="ex_dp.png" X="222" Y="389" Width="8" Height="23" Alpha="255" Visible_Src="0" />
-    <Widget Shape="32" Name="al_m" BitmapList="ex_0.png|ex_1.png|ex_2.png|ex_3.png|ex_4.png|ex_5.png|ex_6.png|ex_7.png|ex_8.png|ex_9.png" X="230" Y="389" Width="24" Height="23" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1051" Spacing="0" Blanking="0" />
-    <Widget Shape="30" Name="btn_[alarm]" Bitmap="btn_alarm.png" X="160" Y="373" Width="112" Height="54" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[calendar]" Bitmap="btn_calendar.png" X="312" Y="230" Width="116" Height="54" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="al_h" BitmapList="ex_0.png|ex_1.png|ex_2.png|ex_3.png|ex_4.png|ex_5.png|ex_6.png|ex_7.png|ex_8.png|ex_9.png" X="40" Y="246" Width="24" Height="23" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="0851" Spacing="0" Blanking="0" />
+    <Widget Shape="30" Name="al_dp" Bitmap="ex_dp.png" X="64" Y="246" Width="8" Height="23" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="al_m" BitmapList="ex_0.png|ex_1.png|ex_2.png|ex_3.png|ex_4.png|ex_5.png|ex_6.png|ex_7.png|ex_8.png|ex_9.png" X="72" Y="246" Width="24" Height="23" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1051" Spacing="0" Blanking="0" />
+    <Widget Shape="30" Name="btn_[alarm]" Bitmap="btn_alarm.png" X="0" Y="230" Width="112" Height="54" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="temp" BitmapList="emb_0.png|emb_1.png|emb_2.png|emb_3.png|emb_4.png|emb_5.png|emb_6.png|emb_7.png|emb_8.png|emb_9.png" X="202" Y="132" Width="44" Height="40" Alpha="255" Visible_Src="0" Digits="2" Alignment="2" Value_Src="2031" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="grado" Bitmap="emb_deg.png" X="246" Y="132" Width="18" Height="40" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[weather]" Bitmap="btn_weather.png" X="152" Y="123" Width="128" Height="60" Alpha="255" Visible_Src="0" />
+    <Widget Shape="32" Name="bat" BitmapList="bt_0.png|bt_1.png|bt_2.png|bt_3.png|bt_4.png|bt_5.png|bt_6.png|bt_7.png|bt_8.png|bt_9.png" X="187" Y="349" Width="30" Height="20" Alpha="255" Visible_Src="0" Digits="3" Alignment="2" Value_Src="0841" Spacing="0" Blanking="1" />
+    <Widget Shape="30" Name="pct" Bitmap="bt_pct.png" X="217" Y="349" Width="18" Height="20" Alpha="255" Visible_Src="0" />
     <Widget Shape="27" Name="agujas" X="0" Y="0" Width="432" Height="514" Alpha="255" Visible_Src="0" HourHandCorrection_En="1" MinuteHandCorrection_En="1" Background_ImageName="" BgImage_rotate_xc="0" BgImage_rotate_yc="0" HourHand_ImageName="hora.png" HourImage_rotate_xc="20" HourImage_rotate_yc="120" MinuteHand_Image="min.png" MinuteImage_rotate_xc="18" MinuteImage_rotate_yc="180" SecondHand_Image="seg.png" SecondImage_rotate_xc="13" SecondImage_rotate_yc="186" />
     <Widget Shape="30" Name="tapa" Bitmap="cap.png" X="204" Y="245" Width="24" Height="24" Alpha="255" Visible_Src="0" />
   </Screen>
