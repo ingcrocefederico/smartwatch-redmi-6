@@ -19,7 +19,9 @@ jobs:
             $p = $_.FullName
             New-Item -ItemType Directory -Force -Path "$p\output" | Out-Null
             Write-Host "== $n =="
-            & .\compiler\compile.exe -b "$p\$n.fprj" "$p\output" "$n.face" 1461256429
+            $id = ([xml](Get-Content "$p\$n.fprj")).FaceProject.Id
+            Write-Host "ID: $id"
+            & .\compiler\compile.exe -b "$p\$n.fprj" "$p\output" "$n.face" $id
             Get-ChildItem "$p\output" | Format-Table Name, Length
             Copy-Item "$p\output\*" faces\ -ErrorAction SilentlyContinue
           }
