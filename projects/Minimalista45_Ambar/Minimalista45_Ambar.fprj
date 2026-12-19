@@ -22,5 +22,6 @@
     <Widget Shape="30" Name="btn_[weather]" Bitmap="btn_weather.png" X="40" Y="436" Width="110" Height="50" Alpha="255" Visible_Src="0" />
     <Widget Shape="30" Name="btn_[alarm]" Bitmap="btn_alarm.png" X="160" Y="436" Width="120" Height="50" Alpha="255" Visible_Src="0" />
     <Widget Shape="30" Name="btn_[hrm]" Bitmap="btn_hrm.png" X="140" Y="350" Width="152" Height="70" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[calendar]" Bitmap="btn_calendar0.png" X="140" Y="96" Width="152" Height="34" Alpha="255" Visible_Src="0" />
   </Screen>
 </FaceProject>

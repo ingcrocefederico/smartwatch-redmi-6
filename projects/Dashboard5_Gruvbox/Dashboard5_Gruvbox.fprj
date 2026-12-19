@@ -20,5 +20,6 @@
     <Widget Shape="32" Name="min" BitmapList="M_0.png|M_1.png|M_2.png|M_3.png|M_4.png|M_5.png|M_6.png|M_7.png|M_8.png|M_9.png" X="142" Y="184" Width="150" Height="154" Alpha="255" Visible_Src="0" Digits="2" Alignment="0" Value_Src="1011" Spacing="0" Blanking="0" />
     <Widget Shape="32" Name="pulso" BitmapList="pu_0.png|pu_1.png|pu_2.png|pu_3.png|pu_4.png|pu_5.png|pu_6.png|pu_7.png|pu_8.png|pu_9.png" X="186" Y="420" Width="45" Height="32" Alpha="255" Visible_Src="0" Digits="3" Alignment="0" Value_Src="0822" Spacing="0" Blanking="1" />
     <Widget Shape="30" Name="btn_[hrm]" Bitmap="btn_hrm.png" X="140" Y="392" Width="200" Height="70" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[calendar]" Bitmap="btn_calendar0.png" X="140" Y="36" Width="292" Height="340" Alpha="255" Visible_Src="0" />
   </Screen>
 </FaceProject>

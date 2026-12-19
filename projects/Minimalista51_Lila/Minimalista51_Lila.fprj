@@ -22,5 +22,6 @@
     <Widget Shape="30" Name="ic_pasos" Bitmap="ic_pasos.png" X="160" Y="414" Width="20" Height="20" Alpha="255" Visible_Src="0" />
     <Widget Shape="32" Name="pasos" BitmapList="low_0.png|low_1.png|low_2.png|low_3.png|low_4.png|low_5.png|low_6.png|low_7.png|low_8.png|low_9.png" X="188" Y="413" Width="60" Height="23" Alpha="255" Visible_Src="0" Digits="5" Alignment="0" Value_Src="0821" Spacing="0" Blanking="1" />
     <Widget Shape="30" Name="btn_[steps]" Bitmap="btn_steps.png" X="152" Y="399" Width="104" Height="51" Alpha="255" Visible_Src="0" />
+    <Widget Shape="30" Name="btn_[calendar]" Bitmap="btn_calendar0.png" X="24" Y="26" Width="120" Height="44" Alpha="255" Visible_Src="0" />
   </Screen>
 </FaceProject>
